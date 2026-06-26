@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC | 個人電子名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <div>
+          <p class="brand-title">ABC Studio</p>
+          <p class="brand-subtitle" data-i18n="brandSubtitle">Design•Code•Future</p>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="control-button" id="langToggle" aria-label="切換語言">EN</button>
+        <button class="control-button" id="themeToggle" aria-label="切換主題">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">個人電子名片 / Digital Profile</p>
+          <h1 data-i18n="heroTitle">ABC<br /><span>UX設計師 & 創新策略師</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">專注於打造如同 Apple 一樣的極簡科技美學體驗，跨界結合產品設計、品牌策略與動畫互動。</p>
+          <div class="hero-actions">
+            <a href="#about" class="button primary" data-i18n="btnAbout">關於我</a>
+            <a href="#contact" class="button secondary" data-i18n="btnContact">聯絡我</a>
+          </div>
+          <div class="stats-grid">
+            <div>
+              <strong>8+</strong>
+              <span data-i18n="statYears">年設計經驗</span>
+            </div>
+            <div>
+              <strong>18</strong>
+              <span data-i18n="statProjects">專案交付</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span data-i18n="statAwards">國際獎項</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="device-card">
+            <div class="screen-glow"></div>
+            <div class="screen-content">
+              <div class="profile-badge">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Profile" />
+                <div>
+                  <p>ABC</p>
+                  <span data-i18n="badgeRole">產品設計師</span>
+                </div>
+              </div>
+              <div class="status-panel">
+                <span>正在研究：沉浸式界面</span>
+                <span>下一步：綠色科技品牌</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-shine"></div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="section-head">
+          <p class="section-label" data-i18n="aboutLabel">關於我</p>
+          <h2 data-i18n="aboutTitle">從創意到製品，我打造有溫度的科技體驗。</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="aboutIntro">我是一名生活在台北的 UX/UI 設計師，喜歡用系統化的視覺語言與動態交互，讓產品不只是好看，更有故事與順暢感。</p>
+            <ul class="about-list">
+              <li data-i18n="aboutItem1">產品策略與服務設計</li>
+              <li data-i18n="aboutItem2">跨平台介面與動畫體驗</li>
+              <li data-i18n="aboutItem3">品牌視覺與視覺識別系統</li>
+            </ul>
+          </div>
+          <div class="about-card">
+            <div class="card-header">
+              <span data-i18n="aboutRole">核心專長</span>
+              <h3 data-i18n="aboutFocus">使用者研究、原型設計、動態介面</h3>
+            </div>
+            <div class="card-list">
+              <div>
+                <strong>專案</strong>
+                <p data-i18n="aboutCard1">智慧健康平台、AR 展示、品牌網站</p>
+              </div>
+              <div>
+                <strong>工具</strong>
+                <p>Figma / Webflow / After Effects / GSAP</p>
+              </div>
+              <div>
+                <strong data-i18n="aboutLocation">地點</strong>
+                <p>台北，台灣</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="achievements">
+        <div class="section-head">
+          <p class="section-label" data-i18n="projectsLabel">成就與項目</p>
+          <h2 data-i18n="projectsTitle">虛擬案例與設計旅程</h2>
+        </div>
+        <div class="project-cards">
+          <article class="project-card">
+            <div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80');"></div>
+            <div class="project-copy">
+              <p class="project-tag" data-i18n="projectTag1">品牌重塑</p>
+              <h3 data-i18n="projectTitle1">Luna 智慧生活</h3>
+              <p data-i18n="projectDesc1">為綠色科技平台打造品牌系統與交互式產品展示頁面。</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=900&q=80');"></div>
+            <div class="project-copy">
+              <p class="project-tag" data-i18n="projectTag2">互動界面</p>
+              <h3 data-i18n="projectTitle2">Nebula AR 展覽</h3>
+              <p data-i18n="projectDesc2">設計沉浸式互動體驗，讓訪客在現場即可與數據與故事對話。</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-image" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80');"></div>
+            <div class="project-copy">
+              <p class="project-tag" data-i18n="projectTag3">數位策略</p>
+              <h3 data-i18n="projectTitle3">Glacier 產品發佈</h3>
+              <p data-i18n="projectDesc3">主導新產品發佈頁與社群內容，提升品牌故事性與轉換率。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="section-head">
+          <p class="section-label" data-i18n="contactLabel">聯絡我</p>
+          <h2 data-i18n="contactTitle">讓我們一起創造下一個作品。</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 data-i18n="contactCardTitle1">每週可協作</h3>
+            <p data-i18n="contactCardDesc1">若你有新概念、品牌設計或數位服務企劃，歡迎聊聊。</p>
+            <p><strong>Email</strong><br />hello@abcstudio.tw</p>
+          </div>
+          <div class="contact-card">
+            <h3 data-i18n="contactCardTitle2">社群/平台</h3>
+            <p>Behance / Dribbble / LinkedIn</p>
+            <div class="social-links">
+              <a href="#" aria-label="Behance">Behance</a>
+              <a href="#" aria-label="Dribbble">Dribbble</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+          </div>
+          <div class="contact-card contact-visual">
+            <div class="visual-chip">Tech + Art</div>
+            <p data-i18n="contactCardDesc2">現階段專注於人性化 UI、品牌形象與綠色科技解決方案。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 ABC Studio. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-sFsqqsI3qS87WTleEf4+wcKNCrkdRgH9nK62mc3sePZBbf97e4Wc8cY7ggN70xj4ePTX1lQ7p1tp9Ar0tZ4WLA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
